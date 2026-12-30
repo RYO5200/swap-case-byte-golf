@@ -5,7 +5,7 @@ const data = fs.readFileSync("/input/" + name);
 
 for (let i = 0; i < data.length; i++) {
   const byte = data[i];
-  if (byte >= 65 && byte <= 90 || byte >= 97 && byte <= 122) {
+  if ((byte|32)>=97&&(byte|32)<=122) {
     data[i] = byte ^ 32;
   }
 }
